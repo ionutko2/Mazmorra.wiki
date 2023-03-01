@@ -4,21 +4,21 @@ Para ejecutar el juego se necesita tener instalado Python y la librería de la i
 
 ## Guía de instalación
 1. Descarga e instalar [Anaconda](https://www.anaconda.com/).
-  1. Ejecutar el archivo descargado.
-  2. Pulsar Next.
-  3. Pulsar I Agree. 
-  4. Elegir si instalarlo solo para este usuario o para todo el equipo y pulsar Next.
-  5. Elegir donde se quiere instalar y pulsar Next.
-  6. Pulsar Install.
+   1. Ejecutar el archivo descargado.
+   2. Pulsar Next.
+   3. Pulsar I Agree. 
+   4. Elegir si instalarlo solo para este usuario o para todo el equipo y pulsar Next.
+   5. Elegir donde se quiere instalar y pulsar Next.
+   6. Pulsar Install.
 2. Instalar Python dentro de un entorno de Anaconda.
-  1. Abrir Anaconda Prompt.
-  2. Escribir conda install python=3.10.6.
+   1. Abrir Anaconda Prompt.
+   2. Escribir conda install python=3.10.6.
 3. En el mismo entorno instalar la librería Pyqt6.
-  1. Ya con el Anaconda Prompt abierto, escribir pip install Pyqt6.
+   1. Ya con el Anaconda Prompt abierto, escribir pip install Pyqt6.
 4. Ejecutar mazmorra.py.
-  1. Descomprimir el archivo.
-  2. Abrir la carpeta dentro de Visual Studio Code.
-  3. Ejecutar el archivo mazmorra.py.
+   1. Descomprimir el archivo.
+   2. Abrir la carpeta dentro de Visual Studio Code.
+   3. Ejecutar el archivo mazmorra.py.
 
 ## Descripción de todos los componentes de la aplicación
 ![mazmorra](https://user-images.githubusercontent.com/95349866/222196486-5350d2da-67f4-4f45-8c52-3883bc6b5b18.png)
